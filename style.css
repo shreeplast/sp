@@ -359,3 +359,40 @@ footer {
 .nav-btn:hover {
     background: #ffb84d;
 }
+
+/* ===== ABOUT / SEO INTRO SECTION ===== */
+.about-seo {
+    padding: 60px 20px;
+    background: #000;
+    text-align: center;
+}
+
+.about-seo h2 {
+    color: orange;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about-seo p {
+    max-width: 900px;
+    margin: 0 auto 18px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.about-seo a {
+    color: orange;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.about-seo a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .about-seo h2 {
+        font-size: 24px;
+    }
+}
